@@ -31,6 +31,10 @@ The game starts in the language of your computer. Change it any time in the paus
 - Day and night, seasons, rain, snow and fog, traffic lights, speed cameras, traffic, fatigue, car washes
 - Radio with 4 stations, gamepad and wheel support
 
+### New in v9.1
+
+- **Updates by itself** — the game checks for a new version once a day; *Esc → Check for updates* checks right away. On Windows it downloads the new version, swaps it in and restarts.
+
 ### New in v9
 
 - **English** language (switch in the pause menu)

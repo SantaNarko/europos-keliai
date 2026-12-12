@@ -41,6 +41,10 @@ F11 ........... visas ekranas
 Pelės dešinys + judinimas – sukti kamerą, ratukas – priartinti
 F1 ............ valdymo langas
 
+NAUJA (v9.1)
+- Atnaujinimai: žaidimas kartą per dieną patikrina, ar yra nauja versija. Esc → Ieškoti atnaujinimų.
+  Windows kompiuteryje atsisiunčia naują versiją, pasikeičia ir pasileidžia iš naujo.
+
 NAUJA (v9)
 - Anglų kalba (Esc → Kalba). Žaidimas pats pasirenka kompiuterio kalbą
 - Kruizo kontrolė: K – laikyti greitį, PgUp / PgDn – ±5 km/h, stabdys – išjungti

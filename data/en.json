@@ -227,5 +227,18 @@
 "★ Šiandienos užsakymas: %s → %s  ·  %s  (+60 %%)": "★ Job of the day: %s → %s  ·  %s  (+60 %%)",
 "Paskutinės kelionės:": "Latest trips:",
 "Dar nieko – pristatyk pirmą krovinį!": "Nothing yet – deliver your first load!",
-"%d d. %s  ·  %s → %s  ·  %s  ·  %d km  ·  %s €": "Day %d %s  ·  %s → %s  ·  %s  ·  %d km  ·  €%s"
+"%d d. %s  ·  %s → %s  ·  %s  ·  %d km  ·  %s €": "Day %d %s  ·  %s → %s  ·  %s  ·  %d km  ·  €%s",
+"★ Atnaujinti iki %s": "★ Update to %s",
+"Ieškoti atnaujinimų": "Check for updates",
+"Nepavyko patikrinti atnaujinimų": "Could not check for updates",
+"Yra nauja Europos Keliai versija %s! Esc → Atnaujinti": "Europos Keliai %s is available! Esc → Update",
+"Turite naujausią versiją (%s)": "You have the newest version (%s)",
+"Tikrinama…": "Checking…",
+"Dabar turite %s, nauja versija: %s.": "You have %s, the new version is %s.",
+"Atnaujinti dabar (žaidimas atsidarys iš naujo)": "Update now (the game restarts)",
+"Atsisiųsti naują versiją": "Download the new version",
+"Vėliau": "Later",
+"Atnaujinimas": "Update",
+"Atsisiunčiamas atnaujinimas…": "Downloading the update…",
+"Nepavyko atsisiųsti atnaujinimo": "Could not download the update"
 }

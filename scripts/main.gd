@@ -11,6 +11,7 @@ const CAREER = preload("res://scripts/career.gd")
 const RADIO = preload("res://scripts/radio.gd")
 const PLANE = preload("res://scripts/plane.gd")
 const GRASS = preload("res://scripts/grass.gd")
+const UPDATER = preload("res://scripts/updater.gd")
 const VEHICLES := [["Vilkikas (su puspriekabe)", 0], ["Autobusas Urban 12", 45000], ["Kurjerio automobilis", 15000]]
 const TRUCKS := [
 	{"name": "Classic 440", "price": 0, "power": 2600.0, "vmax": 25.0},
@@ -118,6 +119,7 @@ var _save_t := 0.0
 var _route_t := 0.0
 var at_city := {}
 var at_station := {}
+var updater
 var logbook: Array = []        # last deliveries: {day, time, from, to, cargo, km, pay, star}
 
 
@@ -194,6 +196,7 @@ func _ready() -> void:
 	hud.hide_loading()
 	get_tree().create_timer(30.0).timeout.connect(_hide_help)
 	hud.toast(tr("Sveikas, vairuotojau! Spausk E mieste ir paimk užsakymą."))
+	_start_updater()
 	await get_tree().physics_frame
 	await get_tree().physics_frame
 	truck.freeze = false
@@ -936,6 +939,7 @@ func _open_pause() -> void:
 		[tr("Radijas: kita stotis / išjungti (U)"), _pause_radio],
 		[tr("Valdymo langas (F1)"), _pause_help],
 		[tr("Kalba: lietuvių  →  English"), _pause_lang],
+		[(tr("★ Atnaujinti iki %s") % updater.info["latest"]) if updater and updater.info.get("newer", false) else tr("Ieškoti atnaujinimų"), _pause_update],
 		[tr("Kelionių žurnalas (G)"), _open_logbook],
 		[tr("Įmonė, įgūdžiai, bankas (J)"), career.open_company],
 		[tr("Pradėti naują žaidimą"), _confirm_new],
@@ -1928,3 +1932,55 @@ func _announce_daily() -> void:
 	if dj.is_empty():
 		return
 	hud.toast(tr("★ Šiandienos užsakymas: %s → %s  ·  %s  (+60 %%)") % [W.cities[dj["from"]]["name"], W.cities[dj["to"]]["name"], Lang.name(dj["cargo"])])
+
+
+
+# ---------------------------------------------------------------- atnaujinimai
+func _start_updater() -> void:
+	updater = UPDATER.new()
+	add_child(updater)
+	updater.cleanup()
+	updater.checked.connect(_on_update_checked)
+	updater.progress.connect(func(t): hud.toast(t))
+	if updater.due():
+		get_tree().create_timer(25.0).timeout.connect(func(): updater.check())
+
+
+var _update_manual := false
+
+func _on_update_checked(i: Dictionary) -> void:
+	if i.has("error"):
+		if _update_manual:
+			hud.toast(tr("Nepavyko patikrinti atnaujinimų"))
+		_update_manual = false
+		return
+	if i.get("newer", false):
+		hud.toast(tr("Yra nauja Europos Keliai versija %s! Esc → Atnaujinti") % i["latest"])
+		if _update_manual:
+			_open_update()
+	elif _update_manual:
+		hud.toast(tr("Turite naujausią versiją (%s)") % i.get("current", ""))
+	_update_manual = false
+
+
+func _pause_update() -> void:
+	if updater.info.get("newer", false):
+		_open_update()
+		return
+	_update_manual = true
+	hud.toast(tr("Tikrinama…"))
+	updater.check()
+
+
+func _open_update() -> void:
+	var i: Dictionary = updater.info
+	var items := []
+	items.append([tr("Dabar turite %s, nauja versija: %s.") % [i.get("current", ""), i.get("latest", "")], false])
+	if str(i.get("notes", "")) != "":
+		items.append([str(i["notes"]), false])
+	if str(i.get("asset", "")) != "":
+		items.append([tr("Atnaujinti dabar (žaidimas atsidarys iš naujo)"), updater.install])
+	else:
+		items.append([tr("Atsisiųsti naują versiją"), updater.install])
+	items.append([tr("Vėliau"), _open_pause])
+	hud.open_menu(tr("Atnaujinimas"), items)
