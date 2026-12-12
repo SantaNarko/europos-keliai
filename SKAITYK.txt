@@ -1,0 +1,116 @@
+EUROPOS KELIAI – Godot 4 versija
+================================
+
+SVARBU: JEI NEVEIKIA KLAVIŠAI
+Godot 4.4+ rodo žaidimą redaktoriaus viduje. Kad klaviatūra veiktų, VIENĄ KARTĄ
+spustelk pele ant žaidimo vaizdo. Arba paleisk atskirame lange: viršuje „Game“
+skiltyje, trijų taškų meniu – išjunk „Embed Game on Next Play“.
+
+RAIŠKA / VISAS EKRANAS
+Žaidimas atsidaro per visą ekraną (1920x1080 arba tavo ekrano dydžio).
+F11 – pilnas ekranas. Jei Godot rodo žaidimą savo lange (1280x720),
+viršuje „Game“ skilties trijų taškų meniu išjunk „Embed Game on Next Play“
+– tada žaidimas atsidarys atskirame, dideliame lange.
+
+KAIP PALEISTI
+1. Atidaryk Godot 4.
+2. Spausk "Import" (Importuoti) ir pasirink failą project.godot šiame aplanke.
+3. Spausk "Import & Edit". Pirmą kartą Godot kelias sekundes ruoš failus.
+4. Viršuje dešinėje spausk ▶ (arba F5). Žaidimas prasidės Vilniuje.
+
+VALDYMAS
+W / S ......... greitis / stabdys (sustojus S – atbulinė)
+A / D ......... vairas
+Tarpas ........ rankinis stabdys
+E ............. miesto / degalinės meniu (užsakymai, kuras, remontas)
+1 / 2 / 3 ..... pasirinkti užsakymą meniu
+C ............. kamera (už nugaros / kabina / iš viršaus)
+L ............. žibintai (auto / išjungti / įjungti)
+R ............. apversti sunkvežimį, jei apvirto
+T ............. pagalba kelyje, kai baigėsi kuras
+M ............. didelis Europos žemėlapis (ratukas – mastelis, tempk pele)
+N ............. mini žemėlapio mastelis
+H ............. signalas
+Z / X ......... posūkių rodikliai, B – avarinė
+U ............. radijas
+J ............. įmonė, bankas, įgūdžiai
+Esc ........... pauzė
+V ............. galinio vaizdo veidrodis
+F3 ............ grafikos kokybė
+F11 ........... visas ekranas
+Pelės dešinys + judinimas – sukti kamerą, ratukas – priartinti
+F1 ............ valdymo langas
+
+NAUJA (v9)
+- Anglų kalba (Esc → Kalba). Žaidimas pats pasirenka kompiuterio kalbą
+- Kruizo kontrolė: K – laikyti greitį, PgUp / PgDn – ±5 km/h, stabdys – išjungti
+- Nuotraukų režimas: F12 – nuotrauka be užrašų į Paveikslėliai / Europos Keliai
+- Kelionių žurnalas: G – iš viso, rekordai, paskutinės kelionės
+- ★ Dienos užsakymas: vienas gerai apmokamas krovinys kasdien (+60 %)
+- Pataisyta: v8 nepasileisdavo naujame Godot 4.4
+
+NAUJA (v8)
+- Transporto priemonių salonas mieste (E): vilkikas, autobusas Urban 12 (45 000 €), kurjerio automobilis (15 000 €)
+  * Autobusas – keleivių reisai tarp miestų (60–550 km)
+  * Automobilis – skubios siuntos su laiko limitu (spėjus +25 %, pavėlavus −30 %)
+- Lėktuvas: oro uostuose (sustok prie oro uosto, E) nusipirk lakūno licenciją (25 000 €) ir skraidink krovinius
+  Shift / Ctrl – trauka, S – kelti nosį, W – leisti, A / D – posūkis, Tarpas – stabdžiai ant žemės, C – kabina
+  Nusileisk ant tako paskirties oro uoste ir sustok – gausi užmokestį, vilkikas atgabenamas į tą miestą
+- Jūrų uostai su kranais, konteineriais ir laivais. Keltai (E uoste) – perplauk jūrą su savo transportu
+- Oro uostai su pakilimo taku, terminalu ir bokštu
+- Žolė pakelėse, siūbuojanti vėjyje (išsijungia esant žemai grafikai)
+- Purvas: transportas tampa purvinas (lyjant greičiau) – nuplauk plovykloje (E mieste)
+
+NAUJA (v7)
+- Pauzės meniu (Esc): grafika, garsas, radijas, naujas žaidimas, išsaugoti ir išeiti
+- Pulto ir žaidimų vairo palaikymas (Xbox/PlayStation): gaidukai – greitis/stabdys, kairė lazdelė – vairas
+- Posūkių rodikliai (Z / X), avarinė (B) – mirksi ant vilkiko ir priekabos, išsijungia po posūkio
+- Šviesoforai miestų sankryžose: eismas sustoja prie raudonos, tu už raudoną gauni 200 € baudą
+- Krovinio žala: atsitrenkus mažėja užmokestis
+- Parkavimas: atbuline pastatyk priekabą žalioje vietoje prie sandėlio rampos – +20 % užmokesčio
+- Įmonė (J): garažai miestuose, samdomi vairuotojai (uždirba kasdien), bankas ir paskolos
+- Lygiai ir įgūdžiai: ADR, ilgi reisai, brangūs kroviniai, ekonomiškas vairavimas
+- 12 pasiekimų su premijomis
+- Radijas (U): 4 stotys su sugeneruota muzika
+- Tiltai su turėklais per upes ir ežerus
+
+NAUJA (v5)
+- Kelkraščiai (žvyras, pereinantis į žolę) prie visų kelių
+- Lietaus lašai ant priekinio stiklo ir veikiantys valytuvai (įsijungia patys lyjant)
+- Galinio vaizdo veidrodis ekrano viršuje (V – įjungti/išjungti)
+- Sunkvežimių salonas mieste: Classic 440, Titan 580, Titan 750 V8 + dažymas 7 spalvomis
+- Greičio kameros prie kelių: viršijus greitį – blyksnis ir bauda
+- Vairuotojo nuovargis: ilgai vairuojant reikia pamiegoti (E mieste/degalinėje → Miegoti)
+
+NAUJA (v2)
+- Dangus su judančiais debesimis, saulėlydžiais ir žvaigždėmis naktį
+- Orai: lietus, sniegas (žiemą), rūkas, debesuota – keičiasi patys; lietuje ir sniege kelias slidesnis
+- Naujas vilkikas (miegamoji kabina, švyturėliai, vamzdžiai, interjeras su besisukančiu vairu)
+- Puspriekabė: tentinė, cisterna arba šaldytuvas su įmonės pavadinimu; sunkesnis krovinys – lėčiau greitėja
+- Eismas: automobiliai, furgonai, sunkvežimiai, autobusai važiuoja dešine puse ir sustoja prieš tave
+- Gatvių šviestuvai (dega naktį), žali kelio ženklai su miestais ir km greitkeliuose
+- Stogų įranga ant aukštų pastatų
+- Tikras spidometras su rodykle, kuro skale ir greičio ribos ženklu
+- Didelis Europos žemėlapis su maršrutu
+
+KAS YRA
+- Tikras Europos žemėlapis (keliai, 81 miestas, reljefas, jūra, ežerai) mastu 1:35
+- Sunkvežimis su tikra fizika (6 ratai, pakaba), variklio garsas, žibintai, kabinos vaizdas
+- Miestai su gatvių tinklu ir pastatais, kurių langai naktį šviečia
+- Laukai, miškai, kaimai, degalinės (~700), greitkelių atitvaros
+- Susidūrimai su medžiais, pastatais, atitvaromis; žala ir remontas
+- Užsakymai tarp miestų, maršrutas žemėlapyje (mėlyna linija), pinigai, kuras
+- Dienos ir nakties ciklas, metų laikai (kas 7 dienas), automatinis išsaugojimas
+
+GRAFIKA
+F3 – grafikos kokybė (aukšta / vidutinė / žema). Jei kompiuteris nespėja,
+žaidimas pats sumažina kokybę.
+Jei vis tiek lėta: project.godot faile pakeisk forward_plus į mobile.
+
+JEI LĖTAI VEIKIA
+F3 – žema kokybė (mažesnė raiška su FSR, mažiau eismo, trumpesni šešėliai).
+V – išjungti galinio vaizdo veidrodį.
+
+EKSPORTAS Į .EXE
+Project > Export > Add > Windows Desktop. Skiltyje "Resources",
+laukelyje "Filters to export non-resource files" įrašyk:  data/*
