@@ -3,7 +3,7 @@ extends Node
 ## Windows: atsisiunčia naują zip, išpakuoja EuroposKeliai.exe, pakeičia save ir pasileidžia iš naujo.
 ## Kitur atidaro atsisiuntimo puslapį. Siunčiama tik užklausa viešai versijų informacijai.
 
-const REPO := "SantaNarko/europos-keliai"
+const REPO := "Vakajank-cy/europos-keliai"
 const STATE := "user://updater.cfg"
 
 signal checked(info: Dictionary)

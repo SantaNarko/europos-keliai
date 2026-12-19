@@ -81,4 +81,4 @@ The GitHub workflow in `.github/workflows/release.yml` builds Windows, Linux and
 
 ## License
 
-[MIT](LICENSE) © 2026 Vakaris Jonas Jankauskas (SantaNarko)
+[MIT](LICENSE) © 2026 Vakaris Jonas Jankauskas (Vakajank-cy)
